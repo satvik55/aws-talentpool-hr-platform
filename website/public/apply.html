@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply Now — TalentPool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">⚡</div>
+      TalentPool
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="jobs.html">Open Roles</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="onboarding.html">Onboarding</a></li>
+      <li><a href="apply.html" class="btn btn-primary active">Apply Now</a></li>
+    </ul>
+    <button class="mobile-toggle">☰</button>
+  </div>
+</nav>
+
+<section class="hero" style="padding-bottom: 40px;">
+  <div class="hero-badge">
+    <span class="dot"></span>
+    <span>Takes 2 minutes · No account needed</span>
+  </div>
+  <h1>Start your <span class="gradient-text">application</span></h1>
+  <p>Tell us a bit about yourself and which role excites you. Our talent team responds within 48 hours.</p>
+</section>
+
+<section class="section" style="padding-top: 0;">
+  <div class="container form-section">
+    <div class="form-card reveal">
+      <div id="formAlert" class="alert"></div>
+      <form id="applyForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Jane Doe">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="+91 98765 43210">
+          </div>
+          <div class="form-group">
+            <label for="experience">Years of Experience *</label>
+            <select id="experience" name="experience" required>
+              <option value="">Select experience</option>
+              <option>Fresher / 0 years</option>
+              <option>1 - 2 years</option>
+              <option>3 - 5 years</option>
+              <option>6 - 9 years</option>
+              <option>10+ years</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="role">Role You're Applying For *</label>
+            <input type="text" id="role" name="role" required placeholder="e.g., Senior Software Engineer">
+          </div>
+          <div class="form-group">
+            <label for="department">Department *</label>
+            <select id="department" name="department" required>
+              <option value="">Select department</option>
+              <option>Engineering</option>
+              <option>Product</option>
+              <option>Design</option>
+              <option>Marketing</option>
+              <option>Sales</option>
+              <option>Data Science</option>
+              <option>Human Resources</option>
+              <option>Finance</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred Work Mode *</label>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="remote" name="work_mode" value="Remote" required>
+              <label for="remote">🌍 Remote</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="hybrid" name="work_mode" value="Hybrid">
+              <label for="hybrid">🏢 Hybrid</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="onsite" name="work_mode" value="Onsite">
+              <label for="onsite">🏙️ Onsite</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Tell us why you're a great fit</label>
+          <textarea id="message" name="message" placeholder="Share a bit about your background, recent projects, and what excites you about this role..."></textarea>
+        </div>
+
+        <div class="form-footer">
+          <button type="submit" class="btn btn-primary btn-lg">Submit Application →</button>
+          <p style="color: var(--text-muted); font-size: 13px; margin-top: 16px;">
+            By applying, you agree to our Privacy Policy. We'll never share your data without consent.
+          </p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      © 2026 TalentPool. All rights reserved. Built on AWS.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

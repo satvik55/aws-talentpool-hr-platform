@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Roles — TalentPool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">⚡</div>
+      TalentPool
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="jobs.html" class="active">Open Roles</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="onboarding.html">Onboarding</a></li>
+      <li><a href="apply.html" class="btn btn-primary">Apply Now</a></li>
+    </ul>
+    <button class="mobile-toggle">☰</button>
+  </div>
+</nav>
+
+<section class="hero" style="padding-bottom: 60px;">
+  <div class="hero-badge">
+    <span class="dot"></span>
+    <span>24 open positions · Updated daily</span>
+  </div>
+  <h1>Find your <span class="gradient-text">next role</span></h1>
+  <p>Browse all open positions across engineering, product, design, and more. Filter by department to find your fit.</p>
+</section>
+
+<section class="section" style="padding-top: 0;">
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All Roles</button>
+      <button class="filter-btn" data-filter="Engineering">Engineering</button>
+      <button class="filter-btn" data-filter="Product">Product</button>
+      <button class="filter-btn" data-filter="Design">Design</button>
+      <button class="filter-btn" data-filter="Marketing">Marketing</button>
+      <button class="filter-btn" data-filter="Sales">Sales</button>
+      <button class="filter-btn" data-filter="Data Science">Data Science</button>
+      <button class="filter-btn" data-filter="Human Resources">HR</button>
+      <button class="filter-btn" data-filter="Finance">Finance</button>
+    </div>
+
+    <div class="reveal">
+
+      <div class="job-card" data-dept="Engineering">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/role-engineer.jpg" alt="Software Engineer" class="job-thumb">
+        <div class="job-info">
+          <h3>Senior Software Engineer (Backend)</h3>
+          <div class="job-card-meta">Bengaluru, India · Full-time · ₹28–45 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Engineering</span>
+            <span class="tag tag-mode">Remote</span>
+            <span class="tag">Node.js · AWS · PostgreSQL</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Engineering">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-engineering.jpg" alt="DevOps Engineer" class="job-thumb">
+        <div class="job-info">
+          <h3>DevOps / Site Reliability Engineer</h3>
+          <div class="job-card-meta">Pune, India · Full-time · ₹24–38 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Engineering</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">Kubernetes · Terraform · AWS</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Engineering">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/role-engineer.jpg" alt="Frontend Engineer" class="job-thumb">
+        <div class="job-info">
+          <h3>Frontend Engineer (React)</h3>
+          <div class="job-card-meta">Remote · Full-time · ₹20–32 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Engineering</span>
+            <span class="tag tag-mode">Remote</span>
+            <span class="tag">React · TypeScript · Figma</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Product">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/role-product.jpg" alt="Product Manager" class="job-thumb">
+        <div class="job-info">
+          <h3>Senior Product Manager</h3>
+          <div class="job-card-meta">Bengaluru, India · Full-time · ₹35–55 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Product</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">B2B SaaS · Discovery · Analytics</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Product">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-product.jpg" alt="Associate PM" class="job-thumb">
+        <div class="job-info">
+          <h3>Associate Product Manager</h3>
+          <div class="job-card-meta">Mumbai, India · Full-time · ₹18–26 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Product</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">Fresher-friendly · MBA preferred</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Design">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/role-design.jpg" alt="UX Designer" class="job-thumb">
+        <div class="job-info">
+          <h3>Senior UX / Product Designer</h3>
+          <div class="job-card-meta">Remote · Full-time · ₹25–40 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Design</span>
+            <span class="tag tag-mode">Remote</span>
+            <span class="tag">Figma · Prototyping · Research</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Design">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-design.jpg" alt="Visual Designer" class="job-thumb">
+        <div class="job-info">
+          <h3>Visual / Brand Designer</h3>
+          <div class="job-card-meta">Bengaluru, India · Full-time · ₹15–22 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Design</span>
+            <span class="tag tag-mode">Onsite</span>
+            <span class="tag">Illustration · Motion · Branding</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Marketing">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-marketing.jpg" alt="Growth Marketing" class="job-thumb">
+        <div class="job-info">
+          <h3>Growth Marketing Manager</h3>
+          <div class="job-card-meta">Remote · Full-time · ₹22–35 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Marketing</span>
+            <span class="tag tag-mode">Remote</span>
+            <span class="tag">SEO · Paid Ads · Attribution</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Marketing">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-marketing.jpg" alt="Content Lead" class="job-thumb">
+        <div class="job-info">
+          <h3>Content Marketing Lead</h3>
+          <div class="job-card-meta">Pune, India · Full-time · ₹18–28 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Marketing</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">Writing · SEO · Strategy</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Sales">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-sales.jpg" alt="Sales AE" class="job-thumb">
+        <div class="job-info">
+          <h3>Enterprise Account Executive</h3>
+          <div class="job-card-meta">Mumbai, India · Full-time · ₹30–50 LPA + Commission</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Sales</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">B2B SaaS · Enterprise · Outbound</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Sales">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-sales.jpg" alt="SDR" class="job-thumb">
+        <div class="job-info">
+          <h3>Sales Development Representative</h3>
+          <div class="job-card-meta">Bengaluru, India · Full-time · ₹8–14 LPA + Commission</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Sales</span>
+            <span class="tag tag-mode">Onsite</span>
+            <span class="tag">Fresher-friendly · Outbound</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Data Science">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-data.jpg" alt="Data Scientist" class="job-thumb">
+        <div class="job-info">
+          <h3>Senior Data Scientist (ML)</h3>
+          <div class="job-card-meta">Remote · Full-time · ₹32–52 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Data Science</span>
+            <span class="tag tag-mode">Remote</span>
+            <span class="tag">Python · PyTorch · LLMs</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Data Science">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-data.jpg" alt="Data Analyst" class="job-thumb">
+        <div class="job-info">
+          <h3>Data Analyst</h3>
+          <div class="job-card-meta">Pune, India · Full-time · ₹12–20 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Data Science</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">SQL · Tableau · Python</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Human Resources">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-hr.jpg" alt="Talent Acquisition" class="job-thumb">
+        <div class="job-info">
+          <h3>Senior Talent Acquisition Partner</h3>
+          <div class="job-card-meta">Bengaluru, India · Full-time · ₹18–28 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">HR</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">Recruiting · Sourcing · Employer Brand</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Human Resources">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-hr.jpg" alt="HR Business Partner" class="job-thumb">
+        <div class="job-info">
+          <h3>HR Business Partner</h3>
+          <div class="job-card-meta">Mumbai, India · Full-time · ₹22–35 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">HR</span>
+            <span class="tag tag-mode">Onsite</span>
+            <span class="tag">People Ops · L&D · Comp</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Finance">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-finance.jpg" alt="Finance Analyst" class="job-thumb">
+        <div class="job-info">
+          <h3>Senior Finance Analyst (FP&A)</h3>
+          <div class="job-card-meta">Pune, India · Full-time · ₹20–32 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Finance</span>
+            <span class="tag tag-mode">Hybrid</span>
+            <span class="tag">CA / CFA · Forecasting · Excel</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+      <div class="job-card" data-dept="Finance">
+        <img src="https://talentpool-assets-satvik.s3.ap-south-1.amazonaws.com/dept-finance.jpg" alt="Finance Ops" class="job-thumb">
+        <div class="job-info">
+          <h3>Finance Operations Associate</h3>
+          <div class="job-card-meta">Bengaluru, India · Full-time · ₹9–15 LPA</div>
+          <div class="job-tags">
+            <span class="tag tag-dept">Finance</span>
+            <span class="tag tag-mode">Onsite</span>
+            <span class="tag">Fresher-friendly · AR/AP · Reconciliation</span>
+          </div>
+        </div>
+        <a href="apply.html" class="btn btn-outline">Apply →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      © 2026 TalentPool. All rights reserved. Built on AWS.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

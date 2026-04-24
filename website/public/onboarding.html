@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onboarding — TalentPool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">⚡</div>
+      TalentPool
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="jobs.html">Open Roles</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="onboarding.html" class="active">Onboarding</a></li>
+      <li><a href="apply.html" class="btn btn-primary">Apply Now</a></li>
+    </ul>
+    <button class="mobile-toggle">☰</button>
+  </div>
+</nav>
+
+<section class="hero" style="padding-bottom: 60px;">
+  <div class="hero-badge">
+    <span class="dot"></span>
+    <span>30-day structured onboarding</span>
+  </div>
+  <h1>Your first <span class="gradient-text">30 days</span></h1>
+  <p>We believe onboarding is one of the highest-leverage investments a company can make. Here's exactly what to expect when you join us.</p>
+</section>
+
+<section class="section" style="padding-top: 0;">
+  <div class="container">
+    <div class="timeline reveal">
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <span class="timeline-day">Day 1</span>
+        <h3 class="timeline-title">Welcome & Setup</h3>
+        <p class="timeline-desc">Pick up your laptop, get access to Slack, GitHub, and Google Workspace. Meet your buddy and manager, and get a tour of the office (or virtual welcome kit if remote).</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <span class="timeline-day">Days 2–3</span>
+        <h3 class="timeline-title">Company & Product Orientation</h3>
+        <p class="timeline-desc">Deep-dive sessions on TalentPool's mission, product, customers, and internal tools. Complete security training and sign key policies.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <span class="timeline-day">Week 1</span>
+        <h3 class="timeline-title">Team Introductions</h3>
+        <p class="timeline-desc">1:1s with every team member. Shadow a customer call, attend standups, and start your first "starter" task — something small but real.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <span class="timeline-day">Week 2</span>
+        <h3 class="timeline-title">First Deliverable</h3>
+        <p class="timeline-desc">Ship your first piece of work — code, design, content, or analysis depending on your role. Celebrate with the team. First manager check-in.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <span class="timeline-day">Week 3</span>
+        <h3 class="timeline-title">Own a Project</h3>
+        <p class="timeline-desc">Take ownership of a real project with clear success metrics. Start working independently while still leaning on your buddy and manager.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <span class="timeline-day">Day 30</span>
+        <h3 class="timeline-title">30-Day Review</h3>
+        <p class="timeline-desc">Structured review with your manager: what's going well, what's hard, what support you need. By now, you should feel productive and at home.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background: rgba(17, 23, 42, 0.5); padding-top: 80px;">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">New joiner registration</span>
+      <h2>Already accepted an offer?</h2>
+      <p>Register your details below so we can prepare your workstation, accounts, and welcome kit before day one.</p>
+    </div>
+
+    <div class="form-section">
+      <div class="form-card reveal">
+        <div id="formAlert" class="alert"></div>
+        <form id="onboardForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required placeholder="Jane Doe">
+            </div>
+            <div class="form-group">
+              <label for="employee_id">Employee ID *</label>
+              <input type="text" id="employee_id" name="employee_id" required placeholder="TP-2026-0421">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="department">Department *</label>
+              <select id="department" name="department" required>
+                <option value="">Select department</option>
+                <option>Engineering</option>
+                <option>Product</option>
+                <option>Design</option>
+                <option>Marketing</option>
+                <option>Sales</option>
+                <option>Data Science</option>
+                <option>Human Resources</option>
+                <option>Finance</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="joining_date">Joining Date *</label>
+              <input type="date" id="joining_date" name="joining_date" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="manager">Reporting Manager *</label>
+            <input type="text" id="manager" name="manager" required placeholder="e.g., Priya Sharma">
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary btn-lg">Complete Registration →</button>
+            <p style="color: var(--text-muted); font-size: 13px; margin-top: 16px;">
+              Your details are stored securely and only visible to your HR Business Partner.
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      © 2026 TalentPool. All rights reserved. Built on AWS.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

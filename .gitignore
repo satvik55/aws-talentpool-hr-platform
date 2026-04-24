@@ -1,0 +1,43 @@
+# Secrets — NEVER commit these
+website/includes/db.php
+*.env
+*.env.*
+*.pem
+*.key
+secrets.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build / dependency artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+logs/
+
+# AWS CLI local config (just in case)
+.aws/
+aws.config
+
+# Backups
+*.bak
+*.backup
+*-old/
+*-backup/
+
+# Archives in repo (optional — remove if you want to commit zips)
+*.zip
+*.tar.gz
