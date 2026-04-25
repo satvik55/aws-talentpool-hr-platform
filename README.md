@@ -5,7 +5,14 @@ A production-style HR portal deployed on AWS with **CloudFormation-provisioned V
 > Built to prove end-to-end cloud skills: IaC, multi-AZ networking, VPC security, a real database tier, decoupled static assets, load balancing, and rolling deploys via ASG Instance Refresh.
 
 **Live demo:** `http://talentpool.hopto.org`
+## Quick Start
 
+Two ways to run this project — pick what suits you:
+
+- **Local demo** (10 min, ₹0 cost) — clone, run with PHP + MySQL on your laptop
+- **Full AWS deployment** (~90 min, requires AWS account) — multi-AZ production setup
+
+Full instructions: see [SETUP.md](SETUP.md)
 ---
 
 ## Architecture
